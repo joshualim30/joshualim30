@@ -23,15 +23,15 @@
 <img src="https://skillicons.dev/icons?i=ts,js,py,dart,html,swift&theme=dark" alt="TypeScript, JavaScript, Python, Dart, HTML, Swift" />
 
 ```text
-TypeScript   ██████████░░░░░░░░░░░░  43.4%
+TypeScript   ██████████░░░░░░░░░░░░  43.3%
 JavaScript   ██████░░░░░░░░░░░░░░░░  27.3%
 Python       █░░░░░░░░░░░░░░░░░░░░░   6.5%
 Dart         █░░░░░░░░░░░░░░░░░░░░░   6.1%
 HTML         █░░░░░░░░░░░░░░░░░░░░░   6.0%
-Swift        █░░░░░░░░░░░░░░░░░░░░░   5.1%
+Swift        █░░░░░░░░░░░░░░░░░░░░░   5.2%
 ```
 
-**4,712** contributions this year · **6** public repositories · **3** stars
+**4,758** contributions this year · **6** public repositories · **3** stars
 
 <sub>Almost all of this year's work is in private repositories, counted here but never named.</sub>
 
