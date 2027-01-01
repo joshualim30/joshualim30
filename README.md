@@ -31,9 +31,9 @@ HTML         █░░░░░░░░░░░░░░░░░░░░░ 
 Swift        █░░░░░░░░░░░░░░░░░░░░░   5.2%
 ```
 
-**4,809** contributions this year · **6** public repositories · **3** stars
+**0** contributions this year · **6** public repositories · **3** stars
 
-<sub>Almost all of this year's work is in private repositories, counted here but never named.</sub>
+<sub>0% of this year's work is in private repositories, counted here but never named.</sub>
 
 </div>
 
